@@ -6,25 +6,26 @@
 
 ## Card
 
-- **id** _long_ - уникальный номер карты
-- **palce** _string_ - идентификатор магазина (опицонально)
+- **id** _long_
+- **palces** _long_ - идентификатор места (опицонально)
 - **name** _string_ - название карты для пользователя
 - **barcode** _string_ - штрихкод карты (опицонально)
-- **owner** _long_ - uid пользователя - владельца карточки
+- **ownerid** _long_ - uid пользователя - владельца карточки
 
 ## Image
 
 - **id** _long_ - уникальный номер изображение, совпадает с названием файла
 - **cardid** _long_ - связанная карточка карточка
 
-## Custom place
+## Places
 
 - **id** _long_ 
 - **name** _string_
-- **cid** _long_ - id координат
+- **isCustom** _boolean_ - 
 
 ## Coordinate
 
 - **id** _long_
+- **placeid** _long_ 
 - **latitude** _double_
 - **longitude** _double_
