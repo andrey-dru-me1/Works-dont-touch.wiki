@@ -19,7 +19,7 @@
 
 ## Places
 
-- **id** _long_ 
+- **id** _long_ - Место
 - **name** _string_
 - **isCustom** _boolean_ - 
 
