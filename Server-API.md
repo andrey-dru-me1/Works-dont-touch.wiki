@@ -109,6 +109,7 @@ POST
 # Cards
 
 ## cards/getList
+GET
 ### Принимает
 - **latitude** _double_ - широта (опицонально)
 - **longitude** _double_ = долгота (опицонально)
@@ -116,6 +117,7 @@ POST
 - **CardList** _CardList_ - список с всеми картами и расстояниями до карт с билжайшими точками применения
 
 ## cards/get
+GET
 ### Принимает
 Параметры запроса
 - **id** _string_ - id карты
@@ -123,6 +125,7 @@ POST
 - **Card** _Card_ - объект карты
 
 ## cards/edit
+POST
 ### Принимает
 json объект
 - **сardEditor** _CardEditor_ - объект с новым состоянием карты
@@ -131,6 +134,7 @@ json объект
 - **Card** _Card_ - измененная карта
 
 ## cards/add
+POST
 ### Принимает
 json объект
 - **receivedCard** _RecivedCard_ - объект создания карты
@@ -141,12 +145,14 @@ json объект
 # Image 
 
 ## image/get
+GET
 ### Принимает
 - **id** _long_ - id изображения
 ### Возвращает
 Фалй в формате multipart/form-data
 
 ## image/upload
+POST
 ### Принимает
 - **file** _file_ - файл изображения
 - **cardId** _long_ - id карточки к которой добавляется изображение
@@ -156,6 +162,7 @@ json объект
 {"id":"id изображения", "cardId":"id карты к которой оно привязано"}
 
 ## image/edit
+POST
 ### Принимает
 - **file** _file_ - файл изображения
 - **id** _long_ - id редактируемового изображение
