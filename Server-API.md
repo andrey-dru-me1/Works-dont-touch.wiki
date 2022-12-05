@@ -76,6 +76,7 @@ POST
 - **Password** - пароль нового пользователя
 ### Результат
 {"code":"ACCEPTED", "reason":"OK"} - пользователь зарегестрирован
+
 {"code":"INTERNAL_SERVER_ERROR", "reason":"can't create new user"} - пользователь зарегестрирован
 
  
@@ -85,6 +86,7 @@ GET/POST
 Ничего
 ### Результат
 {"code":"ACCEPTED", "reason":"OK"} - пользователь авторизован
+
 {"code":"UNAUTHORIZED", "reason":"Wrong password"} - неправильный пользователь
 
 ## auth/change/password
@@ -94,6 +96,7 @@ POST
 - **Password** _string_ - новый пароль
 ### Результат
 {"code":"ACCEPTED", "reason":"OK"} - пароль изменен
+
 {"code":"UNAUTHORIZED", "reason":"Wrong password"} - неправильный пользователь
 
 # Image 
