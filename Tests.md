@@ -639,4 +639,6 @@
 ### Добавление изображения
 ![image](https://user-images.githubusercontent.com/91008014/205698042-da184efa-1ce6-45b9-800a-cf5bb6d84901.png)
 
+### Получение изображения (на скриншоте .txt загружал)
+![image](https://user-images.githubusercontent.com/91008014/205699514-de61aceb-10ca-41c2-851b-fafc63ac4995.png)
  
