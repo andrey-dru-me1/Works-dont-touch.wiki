@@ -15,7 +15,10 @@
 ### ImageAPI:
 * Загрузить к какой-либо карточке
 * Получение изображения
-* Изменение изображения по её id (т.е. изменение содержимого, оставляя изображение с тем же id)
+* Изменение изображения по её id (т.е. изменение содержимого, оставляя изображение с тем же id)]
+
+
+
 
 
 # JSON tests in Postman
@@ -616,5 +619,24 @@
 		}
 	]
 }
+
+# Скриншоты тестов:
+### Регистрация
+![image](https://user-images.githubusercontent.com/91008014/205697013-c932e006-de61-49c1-8eef-8266511e55ad.png)
+
+### Проверка на зарегестрированность
+![image](https://user-images.githubusercontent.com/91008014/205697132-fba54c53-d7f2-4045-979b-303df9c4de1b.png)
+
+### Добавление карты
+![image](https://user-images.githubusercontent.com/91008014/205697500-9c046dfc-2562-44ae-bc67-db01e25a4847.png)
+
+### Получение карточки по Id
+![image](https://user-images.githubusercontent.com/91008014/205697682-b1be6edf-a43f-4b3d-be86-548a4756c034.png)
+
+### Изменение карточки
+![image](https://user-images.githubusercontent.com/91008014/205697870-2ba7ba38-41e5-4730-9b5a-22cd3cf1b677.png)
+
+### Добавление изображения
+![image](https://user-images.githubusercontent.com/91008014/205698042-da184efa-1ce6-45b9-800a-cf5bb6d84901.png)
 
  
