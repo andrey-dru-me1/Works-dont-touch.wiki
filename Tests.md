@@ -191,7 +191,7 @@
 	"info": {
 		"_postman_id": "4fa1d9f7-b9ff-4f29-a2d9-614fd2c32cec",
 		"name": "CardAPI",
-		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
 		"_exporter_id": "24775868"
 	},
 	"item": [
@@ -200,18 +200,10 @@
 			"request": {
 				"auth": {
 					"type": "basic",
-					"basic": [
-						{
-							"key": "password",
-							"value": "World",
-							"type": "string"
-						},
-						{
-							"key": "username",
-							"value": "Hello",
-							"type": "string"
-						}
-					]
+					"basic": {
+						"password": "World",
+						"username": "Hello"
+					}
 				},
 				"method": "POST",
 				"header": [],
@@ -224,19 +216,7 @@
 						}
 					}
 				},
-				"url": {
-					"raw": "https://localhost:8080/v1.0/cards/add",
-					"protocol": "https",
-					"host": [
-						"localhost"
-					],
-					"port": "8080",
-					"path": [
-						"v1.0",
-						"cards",
-						"add"
-					]
-				}
+				"url": "https://localhost:8080/v1.0/cards/add"
 			},
 			"response": []
 		},
@@ -253,34 +233,14 @@
 			"request": {
 				"auth": {
 					"type": "basic",
-					"basic": [
-						{
-							"key": "password",
-							"value": "World",
-							"type": "string"
-						},
-						{
-							"key": "username",
-							"value": "Hello",
-							"type": "string"
-						}
-					]
+					"basic": {
+						"password": "World",
+						"username": "Hello"
+					}
 				},
 				"method": "GET",
 				"header": [],
-				"url": {
-					"raw": "https://localhost:8080/v1.0/cards/getList",
-					"protocol": "https",
-					"host": [
-						"localhost"
-					],
-					"port": "8080",
-					"path": [
-						"v1.0",
-						"cards",
-						"getList"
-					]
-				}
+				"url": "https://localhost:8080/v1.0/cards/getList"
 			},
 			"response": []
 		},
@@ -289,18 +249,10 @@
 			"request": {
 				"auth": {
 					"type": "basic",
-					"basic": [
-						{
-							"key": "password",
-							"value": "World",
-							"type": "string"
-						},
-						{
-							"key": "username",
-							"value": "Hello",
-							"type": "string"
-						}
-					]
+					"basic": {
+						"password": "World",
+						"username": "Hello"
+					}
 				},
 				"method": "GET",
 				"header": [],
@@ -331,18 +283,10 @@
 			"request": {
 				"auth": {
 					"type": "basic",
-					"basic": [
-						{
-							"key": "password",
-							"value": "World",
-							"type": "string"
-						},
-						{
-							"key": "username",
-							"value": "Hello",
-							"type": "string"
-						}
-					]
+					"basic": {
+						"password": "World",
+						"username": "Hello"
+					}
 				},
 				"method": "POST",
 				"header": [],
@@ -355,19 +299,7 @@
 						}
 					}
 				},
-				"url": {
-					"raw": "https://localhost:8080/v1.0/cards/edit",
-					"protocol": "https",
-					"host": [
-						"localhost"
-					],
-					"port": "8080",
-					"path": [
-						"v1.0",
-						"cards",
-						"edit"
-					]
-				}
+				"url": "https://localhost:8080/v1.0/cards/edit"
 			},
 			"response": []
 		}
